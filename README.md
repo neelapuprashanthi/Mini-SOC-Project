@@ -46,7 +46,7 @@ A hands-on Cybersecurity Operations Center (SOC) project focused on Windows endp
 
 ## 📚 Documentation
 - Failed Login Investigation
-- Git Investigation
+- FIM Investigation
 
 ## 🚀 Project Status
 **In Progress** – Core monitoring and detection use cases have been tested. Documentation and final project updates are ongoing.
