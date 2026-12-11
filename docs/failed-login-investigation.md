@@ -28,7 +28,7 @@ Successful – Failed login activity was detected and recorded by Wazuh.
 ## 6. Evidence
 Screenshot: failed-login-alert-verified.png
 
-Location: screenshots/
+Location: docs/
 
 ## 7. Conclusion
 The Mini SOC successfully detected a Windows failed login attempt using Wazuh.
