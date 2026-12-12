@@ -3,6 +3,7 @@
 A hands-on Cybersecurity Operations Center (SOC) project focused on Windows endpoint monitoring, security event detection, and alert investigation using Wazuh.
 
 ## 🎯 Project Objectives
+
 - Monitor Windows endpoint activity.
 - Detect suspicious security events.
 - Generate and analyze security alerts.
@@ -10,6 +11,7 @@ A hands-on Cybersecurity Operations Center (SOC) project focused on Windows endp
 - Understand basic SOC monitoring workflows.
 
 ## 🛠️ Tools & Technologies
+
 - Wazuh 4.14.11
 - Windows 11
 - Ubuntu Server 24.04.5
@@ -18,6 +20,7 @@ A hands-on Cybersecurity Operations Center (SOC) project focused on Windows endp
 - GitHub
 
 ## 🏗️ Project Architecture
+
 1. Windows 11 acts as the monitored endpoint.
 2. Wazuh Agent collects endpoint security events.
 3. Wazuh Manager runs on Ubuntu Server.
@@ -27,17 +30,20 @@ A hands-on Cybersecurity Operations Center (SOC) project focused on Windows endp
 ## 🔍 Implemented Detection Use Cases
 
 ### 1. File Integrity Monitoring (FIM)
+
 - Tested file creation, modification, and deletion.
 - Verified Wazuh alerts for file activity.
 - Observed relevant Wazuh rules.
 
 ### 2. Windows Failed Login Detection
-- Generated a controlled failed network logon test.
+
+- Generated a failed network logon event.
 - Detected Windows Security Event ID 4625.
 - Verified Wazuh Rule ID 60122.
 - Investigated the alert details.
 
 ## 📁 Project Structure
+
 - `docs/` – Investigation notes and project documentation.
 - `scripts/` – Scripts used for project tasks.
 - `screenshots/` – Project evidence and alert screenshots.
@@ -45,22 +51,31 @@ A hands-on Cybersecurity Operations Center (SOC) project focused on Windows endp
 - `requirements.txt` – Project requirements.
 
 ## 📚 Documentation
-- [Failed Login Investigation](docs/failed-login-investigation.md)
-- [FIM Investigation](docs/fim-investigation.md) 
+
+- [Failed Login Investigation](https://github.com/neelapuprashanthi/Mini-SOC-Project/blob/main/docs/failed-login-investigation.md)
+- [FIM Investigation](https://github.com/neelapuprashanthi/Mini-SOC-Project/blob/main/docs/fim-investigation.md)
 
 ## 📸 Project Evidence
 
 ### Wazuh Setup
+
 - [Wazuh Manager Components Status](screenshots/wazuh-manager-components-status.png)
 - [Wazuh Agent Registration Status](screenshots/wazuh-manager-registration-status.png)
 
 ### File Integrity Monitoring (FIM)
+
 - [FIM Script – Create, Modify and Delete Alerts](screenshots/fim-script-all-alerts.png)
 
+### Windows Failed Login Detection
+
+- [Verified Failed Login Alert – Event ID 4625](screenshots/failed-login-alert-verified.png)
+
 ## 🚀 Project Status
+
 **In Progress** – Core monitoring and detection use cases have been tested. Documentation and final project updates are ongoing.
 
 ## 🎓 Learning Outcomes
+
 - Understanding endpoint monitoring.
 - Working with Wazuh Agent and Manager.
 - Identifying Windows security events.
