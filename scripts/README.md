@@ -2,4 +2,6 @@
 
 This folder contains scripts used for the Mini SOC project.
 
-Scripts will be added after Wazuh setup.
+## Available Scripts
+
+- `fim-test.ps1` – Creates, modifies, and deletes a test file to verify Wazuh File Integrity Monitoring (FIM) alerts.
