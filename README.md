@@ -72,7 +72,7 @@ A hands-on Cybersecurity Operations Center (SOC) project focused on Windows endp
 
 ## 🚀 Project Status
 
-**In Progress** – Core monitoring and detection use cases have been tested. Documentation and final project updates are ongoing.
+**Completed** – Core monitoring, detection use cases, investigation reports, and evidence documentation have been implemented and verified.
 
 ## 🎓 Learning Outcomes
 
