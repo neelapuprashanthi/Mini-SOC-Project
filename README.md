@@ -52,7 +52,7 @@ A hands-on Cybersecurity Operations Center (SOC) project focused on Windows endp
 
 ### Wazuh Setup
 - [Wazuh Manager Components Status](screenshots/wazuh-manager-components-status.png)
-- [Wazuh Agent Registration Status](screenshots/wazuh-agent-registration-status.png)
+- [Wazuh Agent Registration Status](screenshots/wazuh-manager-registration-status.png)
 
 ### File Integrity Monitoring (FIM)
 - [FIM Script – Create, Modify and Delete Alerts](screenshots/fim-script-all-alerts.png)
