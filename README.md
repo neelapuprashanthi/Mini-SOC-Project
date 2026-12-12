@@ -45,8 +45,8 @@ A hands-on Cybersecurity Operations Center (SOC) project focused on Windows endp
 - `requirements.txt` – Project requirements.
 
 ## 📚 Documentation
-- Failed Login Investigation
-- FIM Investigation
+- [Failed Login Investigation](docs/failed-login-investigation.md)
+- [FIM Investigation](docs/fim-investigation.md) 
 
 ## 📸 Project Evidence
 
