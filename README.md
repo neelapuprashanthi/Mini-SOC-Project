@@ -48,6 +48,15 @@ A hands-on Cybersecurity Operations Center (SOC) project focused on Windows endp
 - Failed Login Investigation
 - FIM Investigation
 
+## 📸 Project Evidence
+
+### Wazuh Setup
+- [Wazuh Manager Components Status](screenshots/wazuh-manager-components-status.png)
+- [Wazuh Agent Registration Status](screenshots/wazuh-agent-registration-status.png)
+
+### File Integrity Monitoring (FIM)
+- [FIM Script – Create, Modify and Delete Alerts](screenshots/fim-script-all-alerts.png)
+
 ## 🚀 Project Status
 **In Progress** – Core monitoring and detection use cases have been tested. Documentation and final project updates are ongoing.
 
